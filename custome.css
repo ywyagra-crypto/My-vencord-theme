@@ -3,31 +3,30 @@
  * @version       1.0
  * @description   Custom theme
  */
-@import url(https://raw.githubusercontent.com/refact0r/midnight-discord/refs/heads/master/themes/flavors/midnight-background.theme.css);
-@import url(https://raw.githubusercontent.com/Just-Me-22/Compact-Server-Shortcut-Buttons/main/compact-server-shortcuts.css);
-@import url(https://raw.githubusercontent.com/amozeo/discord-css-snippets/refs/heads/main/snippets/compact-search-button.css);
-@import url(https://raw.githubusercontent.com/nvhhr/discordcss/refs/heads/main/snippets/dashless-extended.theme.css);
-@import url(https://raw.githubusercontent.com/KrstlSkll69/vc-snippets/main/OtherStuff/hideGlobalDiscovery.css);
-@import url(https://raw.githubusercontent.com/NSPC911/vencord-themes/refs/heads/main/RefreshedSeamlessChatBar.theme.css);
-@import url(https://raw.githubusercontent.com/Mnky313/Discord_Themes/refs/heads/main/Hide_Elements.css);
-@import url(https://raw.githubusercontent.com/MEWPASCO/dangerous-action-warning/main/danger.css);
-@import url(https://raw.githubusercontent.com/yiruzu/vencord-snippets/refs/heads/main/snippets/BubbleUsernames/import.css);
-@import url(https://raw.githubusercontent.com/MEWPASCO/visual-refresh-compact-title-bar-fork/main/desktop.css);
-@import url(https://raw.githubusercontent.com/davart154/Themes/refs/heads/main/Snippets/Colored%20Mentions/ColoredMentionsSource.css);
-@import url(https://raw.githubusercontent.com/davart154/Themes/refs/heads/main/Snippets/Mana%20Sidebar%20Notice/ManaSidebarNoticeSource.css);
-@import url(https://raw.githubusercontent.com/davart154/Themes/refs/heads/main/Snippets/Mana%20Profile/ManaProfileSource.css);
-@import url(https://raw.githubusercontent.com/davart154/Themes/refs/heads/main/Snippets/Mana%20Panel/ManaPanelSource.css);
-@import url(https://raw.githubusercontent.com/davart154/Themes/refs/heads/main/Snippets/Mana%20Page%20Switcher/ManaPageSwitcherSource.css);
-@import url(https://raw.githubusercontent.com/davart154/Themes/refs/heads/main/Snippets/Mana%20Media/ManaMediaSource.css);
-@import url(https://raw.githubusercontent.com/davart154/Themes/refs/heads/main/Snippets/Mana%20Guild/ManaGuildSource.css);
-@import url(https://raw.githubusercontent.com/davart154/Themes/refs/heads/main/Snippets/Mana%20Friend%20List/ManaFriendListSource.css);
-@import url(https://raw.githubusercontent.com/DiscordStyles/HorizontalServerList/deploy/HorizontalServerList.theme.css);
-@import url(https://raw.githubusercontent.com/MEWPASCO/rolesborder/refs/heads/main/border.css);
-@import url(https://raw.githubusercontent.com/davart154/Themes/refs/heads/main/Snippets/Plugin%20Icon%20Consistency/IconConsistencySource.css);
-@import url(https://raw.githubusercontent.com/NSPC911/vencord-themes/refs/heads/main/ChatBubblesKinda.theme.css);
-@import url(https://raw.githubusercontent.com/NSPC911/vencord-themes/refs/heads/main/MidnightIslandChatStatus.theme.css);
-@import url(https://raw.githubusercontent.com/NSPC911/vencord-themes/refs/heads/main/CSSSnippets.theme.css);
 
+@import url(https://raw.githubusercontent.com/refact0r/midnight-discord/refs/heads/master/themes/flavors/midnight-background.theme.css);
+@import url(https://raw.githubusercontent.com/nvhhr/discordcss/refs/heads/main/snippets/dashless-extended.theme.css);
+@import url(https://raw.githubusercontent.com/yiruzu/vencord-snippets/refs/heads/main/snippets/BubbleUsernames/import.css);
+@import url(https://raw.githubusercontent.com/EPOS05/cleaner-discord-theme/refs/heads/main/snippets/Mention-Replying%20Gradient%20Highlight%20Colors.css);
+@import url(https://raw.githubusercontent.com/davart154/Themes/refs/heads/main/Snippets/Mana/ManaSource.css);
+@import url(https://raw.githubusercontent.com/Today20092/DiscordAtkinsonHyperlegible/refs/heads/main/HyperLegibleFont.theme.css);
+@import url(https://raw.githubusercontent.com/BIurple/VC-Themes/refs/heads/main/Extras/SeamlessChatBar.css);
+@import url(https://raw.githubusercontent.com/Mnky313/Discord_Themes/refs/heads/main/Hide_Elements.css);
+@import url(https://discord-extensions.github.io/modern-indicators/src/source.css);
+@import url(https://nspc911.github.io/vencord-themes/ChatBubblesKinda.theme.css);
+@import url(https://raw.githubusercontent.com/DiscordStyles/HorizontalServerList/deploy/HorizontalServerList.theme.css);
+
+:root {
+  /* border for the messages          *\
+  \* set to none if you dont want any */
+  --cbk-border: none;
+  /* background for the messages             *\
+  \* set to transparent if you dont want any */
+  --cbk-background: #ffffff11;
+  /* border radius for the messages  *\
+  \* set to 0px if you dont want any */
+  --cbk-border-radius: 10px;
+}
 
 
 body {
@@ -37,52 +36,21 @@ body {
     font-weight: 400; /* normal text font weight. DOES NOT AFFECT BOLD TEXT */
 
     /* sizes */
-    --gap: 6px; /* spacing between panels */
+    --gap: 12px; /* spacing between panels */
     --divider-thickness: 4px; /* thickness of unread messages divider and highlighted message borders */
     --border-thickness: 1px; /* thickness of borders around main panels. DOES NOT AFFECT OTHER BORDERS */
 
-    /* animation/transition options */
-    --animations: on; /* off: disable animations/transitions, on: enable animations/transitions */
-    --list-item-transition: 0.2s ease; /* transition for list items */
-    --dms-icon-svg-transition: 0.4s ease; /* transition for the dms icon */
-    --border-hover-transition: 0.2s ease; /* transition for borders when hovered */
-
-    /* top bar options */
-    --top-bar-height: var(--gap); /* height of the top bar (discord default is 36px, old discord style is 24px, var(--gap) recommended if button position is set to titlebar) */
-    --top-bar-button-position: titlebar; /* off: default position, hide: hide buttons completely, titlebar: move inbox button to channel titlebar (will hide title) */
-    --top-bar-title-position: off; /* off: default centered position, hide: hide title completely, left: left align title (like old discord) */
-    --subtle-top-bar-title: on; /* off: default, on: hide the icon and use subtle text color (like old discord) */
-
-    /* window controls */
-    --custom-window-controls: on; /* off: default window controls, on: custom window controls */
-    --window-control-size: 0px; /* size of custom window controls */
-
-    /* dms button options */
-    --custom-dms-icon: custom; /* off: use default discord icon, hide: remove icon entirely, custom: use custom icon */
-    --dms-icon-svg-url: url('https://refact0r.github.io/midnight-discord/assets/Font_Awesome_5_solid_moon.svg'); /* icon svg url. MUST BE A SVG. */
-    --dms-icon-svg-size: 90%; /* size of the svg (css mask-size property) */
-    --dms-icon-color-before: var(--icon-subtle); /* normal icon color */
-    --dms-icon-color-after: var(--white); /* icon color when button is hovered/selected */
-    --custom-dms-background: off; /* off to disable, image to use a background image (must set url variable below), color to use a custom color/gradient */
-    --dms-background-image-url: url(''); /* url of the background image */
-    --dms-background-image-size: cover; /* size of the background image (css background-size property) */
-    --dms-background-color: linear-gradient(70deg, var(--blue-2), var(--purple-2), var(--red-2)); /* fixed color/gradient (css background property) */
-
     /* background image options */
     --background-image: on; /* off: no background image, on: enable background image (must set url variable below) */
-    --background-image-url: url('https://static1.e621.net/data/7c/72/7c72d917c5a02b1e9158a6fa77420905.jpg'); /* url of the background image */
+    --background-image-url: url(https://pbs.twimg.com/media/HXf2nWeXMAAYJO1?format=jpg&name=large); /* url of the background image */
 
     /* transparency/blur options */
     /* NOTE: TO USE TRANSPARENCY/BLUR, YOU MUST HAVE TRANSPARENT BG COLORS. FOR EXAMPLE: --bg-4: hsla(220, 15%, 10%, 0.7); */
     --transparency-tweaks: on; /* off: no changes, on: remove some elements for better transparency */
     --remove-bg-layer: off; /* off: no changes, on: remove the base --bg-3 layer for use with window transparency (WILL OVERRIDE BACKGROUND IMAGE) */
     --panel-blur: on; /* off: no changes, on: blur the background of panels */
-    --blur-amount: 6px; /* amount of blur */
-    --bg-floating: hsla(220, 15%, 13%, 0.9); /* set this to a more opaque color if floating panels look too transparent. only applies if panel blur is on  */
-
-    /* chatbar options */
-    --custom-chatbar: separated; /* off: default chatbar, separated: chatbar separated from chat */
-    --chatbar-height: 56px; /* height of the chatbar (56px by default, 47px to align with user panel, 56px recommended for separated) */
+    --blur-amount: 2px; /* amount of blur */
+    --bg-floating: hsla(220, 15%, 13%, 0.1); /* set this to a more opaque color if floating panels look too transparent. only applies if panel blur is on  */
 
     /* other options */
     --small-user-panel: on; /* off: default user panel, on: smaller user panel like in old discord */
@@ -104,65 +72,8 @@ body {
     --bg-1: hsla(220, 15%, 20%, 0.6); /* dark buttons when clicked */
     --bg-2: hsla(220, 15%, 16%, 0.6); /* dark buttons */
     --bg-3: hsla(220, 15%, 13%, 0.6); /* spacing, secondary elements */
-    --bg-4: hsla(220, 15%, 10%, 0.6); /* main background color */
+    --bg-4: hsla(220, 15%, 10%, 0.5); /* main background color */
     --hover: hsla(221, 19%, 40%, 0.1); /* channels and buttons when hovered */
     --active: hsla(220, 19%, 40%, 0.2); /* channels and buttons when clicked or selected */
     --active-2: hsla(220, 19%, 40%, 0.3); /* extra state for transparent buttons */
     --message-hover: hsla(220, 0%, 0%, 0.1); /* messages when hovered */
-
-    /* accent colors */
-    --accent-1: var(--blue-1); /* links and other accent text */
-    --accent-2: var(--blue-2); /* small accent elements */
-    --accent-3: var(--blue-3); /* accent buttons */
-    --accent-4: var(--blue-4); /* accent buttons when hovered */
-    --accent-5: var(--blue-5); /* accent buttons when clicked */
-    --accent-new: var(--accent-2); /* stuff that's normally red like mute/deafen buttons */
-    --mention: linear-gradient(to right, color-mix(in hsl, var(--accent-2), transparent 90%) 40%, transparent); /* background of messages that mention you */
-    --mention-hover: linear-gradient(to right, color-mix(in hsl, var(--accent-2), transparent 95%) 40%, transparent); /* background of messages that mention you when hovered */
-    --reply: linear-gradient(to right, color-mix(in hsl, var(--text-3), transparent 90%) 40%, transparent); /* background of messages that reply to you */
-    --reply-hover: linear-gradient(to right, color-mix(in hsl, var(--text-3), transparent 95%) 40%, transparent); /* background of messages that reply to you when hovered */
-
-    /* status indicator colors */
-    --online: var(--green-2); /* change to #40a258 for default */
-    --dnd: var(--red-2); /* change to #d83a41 for default */
-    --idle: var(--yellow-2); /* change to #cc954c for default */
-    --streaming: var(--purple-2); /* change to ##9147ff for default */
-    --offline: var(--text-4); /* change to #82838b for default offline color */
-
-    /* border colors */
-    --border-light: var(--hover); /* general light border color */
-    --border: var(--active); /* general normal border color */
-    --border-hover: var(--active); /* border color of panels when hovered */
-    --button-border: hsl(220, 0%, 100%, 0.1); /* neutral border color of buttons */
-
-    /* base colors */
-    --red-1: oklch(75% 0.12 0);
-    --red-2: oklch(70% 0.12 0);
-    --red-3: oklch(65% 0.12 0);
-    --red-4: oklch(60% 0.12 0);
-    --red-5: oklch(55% 0.12 0);
-
-    --green-1: oklch(75% 0.11 170);
-    --green-2: oklch(70% 0.11 170);
-    --green-3: oklch(65% 0.11 170);
-    --green-4: oklch(60% 0.11 170);
-    --green-5: oklch(55% 0.11 160);
-
-    --blue-1: oklch(75% 0.1 215);
-    --blue-2: oklch(70% 0.1 215);
-    --blue-3: oklch(65% 0.1 215);
-    --blue-4: oklch(60% 0.1 215);
-    --blue-5: oklch(55% 0.1 215);
-
-    --yellow-1: oklch(80% 0.11 90);
-    --yellow-2: oklch(75% 0.11 90);
-    --yellow-3: oklch(70% 0.11 90);
-    --yellow-4: oklch(65% 0.11 90);
-    --yellow-5: oklch(60% 0.11 90);
-
-    --purple-1: oklch(75% 0.11 310);
-    --purple-2: oklch(70% 0.11 310);
-    --purple-3: oklch(65% 0.11 310);
-    --purple-4: oklch(60% 0.11 310);
-    --purple-5: oklch(55% 0.11 310);
-}
